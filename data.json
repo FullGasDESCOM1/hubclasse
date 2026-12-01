@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T03:57:00Z",
+ "generatedAt": "2026-12-01T03:57:27Z",
  "links": [
   {
    "name": "Campus",
@@ -453,10 +453,10 @@
    "ZORATTI CARLO"
   ],
   [
-   "2026-12-04T07:30:00Z",
-   "2026-12-04T10:30:00Z",
+   "2026-12-03T14:15:00Z",
+   "2026-12-03T17:15:00Z",
    "GRAPHIC DESIGN - UNITA' DIDATTICA 1",
-   "ROOM 1 - Torino San Quintino 39",
+   "ROOM 302 - Torino Nizza 18",
    "DA SILVA NICODEMOS LUIZA"
   ],
   [
@@ -698,10 +698,10 @@
    "FOLLINI BERNARDO MARIA"
   ],
   [
-   "2027-01-07T10:45:00Z",
-   "2027-01-07T13:45:00Z",
+   "2027-01-07T10:30:00Z",
+   "2027-01-07T13:30:00Z",
    "GRAPHIC DESIGN - UNITA' DIDATTICA 2",
-   "ROOM 9 - Torino San Quintino 39",
+   "ROOM 7 - Torino San Quintino 39",
    "CASTAGNOLA RUGGERO"
   ],
   [
@@ -722,7 +722,7 @@
    "2027-01-11T10:45:00Z",
    "2027-01-11T13:45:00Z",
    "WORKSHOP - SCRITTURA CREATIVA 1",
-   "ROOM 3 - Torino San Quintino 39",
+   "ROOM 7 - Torino San Quintino 39",
    "GIACOMELLI MARCO ENRICO"
   ],
   [
@@ -1228,6 +1228,34 @@
    "COMPUTER GRAPHIC - UNITA' DIDATTICA 2",
    "ROOM 302 - Torino Nizza 18",
    "CAGLIERO PAOLO"
+  ],
+  [
+   "2027-04-28T09:45:00Z",
+   "2027-04-28T12:45:00Z",
+   "COMPUTER GRAPHIC - UNITA' DIDATTICA 1",
+   "MAC LAB - Torino San Quintino 39",
+   "LAMPIS MARCO"
+  ],
+  [
+   "2027-04-28T13:15:00Z",
+   "2027-04-28T16:15:00Z",
+   "SEMIOTICA DELL'ARTE",
+   "AULA MAGNA - Torino San Quintino 39",
+   "TENAGLIA FRANCESCO"
+  ],
+  [
+   "2027-04-29T08:45:00Z",
+   "2027-04-29T11:45:00Z",
+   "METODOLOGIA PROGETTUALE DELLA COMUNICAZIONE VISIVA 1 - UNITA' DIDATTICA 1",
+   "ROOM 304 - Torino Nizza 18",
+   "PACIULLO PIETRO"
+  ],
+  [
+   "2027-04-29T12:15:00Z",
+   "2027-04-29T16:15:00Z",
+   "METODOLOGIA PROGETTUALE DELLA COMUNICAZIONE VISIVA 1 - UNITA' DIDATTICA 2",
+   "ROOM 304 - Torino Nizza 18",
+   "DE STEFANO GABRIELLA"
   ]
  ],
  "deadlines": [
