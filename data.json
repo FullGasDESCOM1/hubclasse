@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T03:57:27Z",
+ "generatedAt": "2026-12-04T03:40:59Z",
  "links": [
   {
    "name": "Campus",
@@ -460,13 +460,6 @@
    "DA SILVA NICODEMOS LUIZA"
   ],
   [
-   "2026-12-04T10:45:00Z",
-   "2026-12-04T13:45:00Z",
-   "FONDAMENTI DI MARKETING CULTURALE",
-   "ROOM 8 - Torino San Quintino 39",
-   "GALLINA FILIPPO GIUSEPPE"
-  ],
-  [
    "2026-12-06T23:00:00Z",
    "2026-12-07T22:59:59Z",
    "Immacolata",
@@ -887,6 +880,13 @@
    "FOLLINI BERNARDO MARIA"
   ],
   [
+   "2027-01-29T10:45:00Z",
+   "2027-01-29T13:45:00Z",
+   "FONDAMENTI DI MARKETING CULTURALE",
+   "ROOM 4 - Torino San Quintino 39",
+   "GALLINA FILIPPO GIUSEPPE"
+  ],
+  [
    "2027-03-02T10:45:00Z",
    "2027-03-02T13:45:00Z",
    "COMPUTER GRAPHIC - UNITA' DIDATTICA 2",
@@ -1256,6 +1256,20 @@
    "METODOLOGIA PROGETTUALE DELLA COMUNICAZIONE VISIVA 1 - UNITA' DIDATTICA 2",
    "ROOM 304 - Torino Nizza 18",
    "DE STEFANO GABRIELLA"
+  ],
+  [
+   "2027-04-30T09:45:00Z",
+   "2027-04-30T12:45:00Z",
+   "FONDAMENTI DI MARKETING CULTURALE",
+   "ROOM 6 - Torino San Quintino 39",
+   "GALLINA FILIPPO GIUSEPPE"
+  ],
+  [
+   "2027-04-30T22:00:00Z",
+   "2027-05-01T21:59:59Z",
+   "Festa del Lavoro",
+   "",
+   ""
   ]
  ],
  "deadlines": [
