@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T03:57:08Z",
+ "generatedAt": "2026-12-09T03:09:40Z",
  "links": [
   {
    "name": "Campus",
@@ -1277,6 +1277,34 @@
    "COMPUTER GRAPHIC - UNITA' DIDATTICA 2",
    "ROOM 302 - Torino Nizza 18",
    "CAGLIERO PAOLO"
+  ],
+  [
+   "2027-05-05T08:45:00Z",
+   "2027-05-05T11:45:00Z",
+   "METODOLOGIA PROGETTUALE DELLA COMUNICAZIONE VISIVA 1 - UNITA' DIDATTICA 1",
+   "ROOM 304 - Torino Nizza 18",
+   "PACIULLO PIETRO"
+  ],
+  [
+   "2027-05-05T12:15:00Z",
+   "2027-05-05T16:15:00Z",
+   "METODOLOGIA PROGETTUALE DELLA COMUNICAZIONE VISIVA 1 - UNITA' DIDATTICA 2",
+   "ROOM 304 - Torino Nizza 18",
+   "DE STEFANO GABRIELLA"
+  ],
+  [
+   "2027-05-07T06:30:00Z",
+   "2027-05-07T09:30:00Z",
+   "COMPUTER GRAPHIC - UNITA' DIDATTICA 1",
+   "MAC LAB - Torino San Quintino 39",
+   "LAMPIS MARCO"
+  ],
+  [
+   "2027-05-07T09:45:00Z",
+   "2027-05-07T12:45:00Z",
+   "FONDAMENTI DI MARKETING CULTURALE",
+   "ROOM 6 - Torino San Quintino 39",
+   "GALLINA FILIPPO GIUSEPPE"
   ]
  ],
  "deadlines": [
