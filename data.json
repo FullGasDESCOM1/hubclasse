@@ -1437,5 +1437,568 @@
    "user": "r.disabatino",
    "domain": "ied.it"
   }
- ]
+ ],
+ "missions": [
+  {
+   "n": 1,
+   "t": "Un vestito da bambino in taglia adulta",
+   "lvl": 4,
+   "time": "Mezza giornata",
+   "doc": "Foto",
+   "d": "Cuci, modifica o assembla un vestito che abbia tutto di un abito da bambino (colori, forme, dettagli) ma nella tua taglia. Indossalo e fatti fotografare dove ti sembra giusto."
+  },
+  {
+   "n": 2,
+   "t": "Registra il tuo quartiere",
+   "lvl": 2,
+   "time": "1 ora",
+   "doc": "Audio",
+   "d": "Esci con il telefono e registra dai 5 ai 10 minuti di suoni del tuo quartiere, senza parlare. Annota dove eri e a che ora."
+  },
+  {
+   "n": 3,
+   "t": "Un documentario su un bambino",
+   "lvl": 4,
+   "time": "Mezza giornata",
+   "doc": "Video",
+   "d": "Gira un breve video, da 1 a 3 minuti, su un bambino piccolo che conosci: cosa fa, cosa dice, come guarda le cose. Prima chiedi il permesso ai genitori."
+  },
+  {
+   "n": 4,
+   "t": "Avvia un ciclo di lezioni",
+   "lvl": 5,
+   "time": "Più giorni",
+   "doc": "Foto + testo",
+   "d": "Organizza un piccolo incontro in cui qualcuno insegna una cosa che sa fare, anche a tre persone in un salotto. Documenta chi ha parlato, di cosa e chi c'era."
+  },
+  {
+   "n": 5,
+   "t": "Ricrea un oggetto dal passato di qualcuno",
+   "lvl": 3,
+   "time": "3 ore",
+   "doc": "Oggetto + testo",
+   "d": "Chiedi a una persona di descriverti un oggetto che ha perso o che non ha più. Ricostruiscilo solo dalla sua descrizione, con i materiali che hai, e fotografalo accanto alle sue parole."
+  },
+  {
+   "n": 6,
+   "t": "Un poster di ombre",
+   "lvl": 2,
+   "time": "2 ore",
+   "doc": "Grafica",
+   "d": "Fotografa ombre che ti colpiscono: oggetti, persone, la luce che entra da una finestra. Componi le immagini in un poster."
+  },
+  {
+   "n": 7,
+   "t": "Rimetti in scena un'intervista radio",
+   "lvl": 3,
+   "time": "2 ore",
+   "doc": "Audio o video",
+   "d": "Scegli tre minuti di un'intervista radio o di un podcast e rimettili in scena con un'altra persona, parola per parola. Registrate il risultato."
+  },
+  {
+   "n": 8,
+   "t": "Una retrospettiva in un luogo pubblico",
+   "lvl": 4,
+   "time": "Mezza giornata",
+   "doc": "Foto",
+   "d": "Scegli una persona che crea qualcosa, anche un amico o un parente, e allestisci una piccola mostra dei suoi lavori in uno spazio pubblico, anche solo per un'ora."
+  },
+  {
+   "n": 9,
+   "t": "Una costellazione di lentiggini",
+   "lvl": 1,
+   "time": "20 minuti",
+   "doc": "Foto",
+   "d": "Trova qualcuno con lentiggini o nei, unisci i puntini con una penna lavabile (o su una sua foto) e dai un nome alla costellazione che ne esce."
+  },
+  {
+   "n": 10,
+   "t": "Il volantino della tua giornata",
+   "lvl": 1,
+   "time": "30 minuti",
+   "doc": "Grafica",
+   "d": "Progetta un volantino che pubblicizza la tua giornata di oggi come se fosse un evento imperdibile: titolo, orari, luoghi, ospiti."
+  },
+  {
+   "n": 11,
+   "t": "Una cicatrice e la sua storia",
+   "lvl": 1,
+   "time": "30 minuti",
+   "doc": "Foto + testo",
+   "d": "Fotografa una tua cicatrice e scrivi come te la sei fatta."
+  },
+  {
+   "n": 12,
+   "t": "Il tatuaggio di un vicino",
+   "lvl": 3,
+   "time": "2 ore",
+   "doc": "Foto",
+   "d": "Fai il ritratto di un tuo vicino di casa e trasformalo in un tatuaggio temporaneo, con carta transfer o una penna sulla pelle. Fotografa il risultato."
+  },
+  {
+   "n": 13,
+   "t": "Il momento dopo un crimine",
+   "lvl": 3,
+   "time": "2 ore",
+   "doc": "Foto",
+   "d": "Allestisci e fotografa la scena subito dopo un piccolo crimine inventato, come un furto di biscotti o un vaso rotto: indizi, disordine, dettagli."
+  },
+  {
+   "n": 14,
+   "t": "La tua vita in meno di un giorno",
+   "lvl": 3,
+   "time": "Una giornata",
+   "doc": "Testo",
+   "d": "Scrivi la storia della tua vita in una sola giornata, dall'inizio a oggi, senza fermarti troppo a correggere."
+  },
+  {
+   "n": 15,
+   "t": "Uno scacciapensieri in un parcheggio",
+   "lvl": 2,
+   "time": "1 ora",
+   "doc": "Foto",
+   "d": "Appendi uno scacciapensieri, anche costruito da te, su un albero di un parcheggio. Fotografalo e lascialo lì."
+  },
+  {
+   "n": 16,
+   "t": "Il tuo letto di carta",
+   "lvl": 3,
+   "time": "3 ore",
+   "doc": "Oggetto",
+   "d": "Costruisci un modellino del tuo letto, con coperte, cuscini e quello che c'è sopra, usando solo carta e cartone."
+  },
+  {
+   "n": 17,
+   "t": "Registra una meditazione guidata",
+   "lvl": 1,
+   "time": "30 minuti",
+   "doc": "Audio",
+   "d": "Scrivi e registra con la tua voce una meditazione guidata di qualche minuto, pensata per qualcuno che conosci o per te."
+  },
+  {
+   "n": 18,
+   "t": "Il poster di quando eri adolescente",
+   "lvl": 2,
+   "time": "2 ore",
+   "doc": "Grafica",
+   "d": "Ricostruisci, a mano o in digitale, un poster che avevi appeso in camera da adolescente."
+  },
+  {
+   "n": 19,
+   "t": "Illustra la storia di vita di qualcuno",
+   "lvl": 3,
+   "time": "3 ore",
+   "doc": "Disegno o oggetto",
+   "d": "Fatti raccontare la storia di vita di una persona anziana, poi illustra una scena o costruisci un oggetto che la rappresenti."
+  },
+  {
+   "n": 20,
+   "t": "Una foto di famiglia di due famiglie",
+   "lvl": 4,
+   "time": "Mezza giornata",
+   "doc": "Foto",
+   "d": "Metti insieme due famiglie, o due gruppi di amici che non si conoscono, in un'unica foto di famiglia in posa."
+  },
+  {
+   "n": 21,
+   "t": "Scolpisci un busto",
+   "lvl": 3,
+   "time": "3 ore",
+   "doc": "Oggetto",
+   "d": "Modella il busto di una persona che conosci, con pongo, das, carta o quello che hai."
+  },
+  {
+   "n": 22,
+   "t": "Ricrea una scena dalla vita di qualcuno",
+   "lvl": 3,
+   "time": "2 ore",
+   "doc": "Foto",
+   "d": "Fatti raccontare un episodio preciso della vita di qualcuno e rimettilo in scena, fotografandolo."
+  },
+  {
+   "n": 23,
+   "t": "Ricrea questa foto",
+   "lvl": 2,
+   "time": "1 ora",
+   "doc": "Foto",
+   "d": "Trova una vecchia foto, tua o di famiglia, e rifalla oggi il più uguale possibile: stessa posa, stessa inquadratura, se puoi stesso luogo."
+  },
+  {
+   "n": 24,
+   "t": "Una cover di \"Don't Dream It's Over\"",
+   "lvl": 3,
+   "time": "2 ore",
+   "doc": "Audio o video",
+   "d": "Registra la tua versione della canzone dei Crowded House, anche solo voce, anche stonata."
+  },
+  {
+   "n": 25,
+   "t": "Il video di qualcuno che balla",
+   "lvl": 2,
+   "time": "1 ora",
+   "doc": "Video",
+   "d": "Filma una persona che balla, dove vuole e come vuole, per almeno un minuto."
+  },
+  {
+   "n": 26,
+   "t": "Disegna un capo da fare all'uncinetto",
+   "lvl": 3,
+   "time": "2 ore",
+   "doc": "Disegno",
+   "d": "Progetta un capo d'abbigliamento da realizzare a uncinetto o a maglia: schizzo, colori, misure."
+  },
+  {
+   "n": 27,
+   "t": "Fotografa il sole",
+   "lvl": 1,
+   "time": "15 minuti",
+   "doc": "Foto",
+   "d": "Fai una foto del sole. Senza guardarlo direttamente."
+  },
+  {
+   "n": 28,
+   "t": "Rimonta una pagina di album",
+   "lvl": 2,
+   "time": "1 ora",
+   "doc": "Foto",
+   "d": "Prendi una pagina di un album di famiglia e ricomponila: nuovo ordine, nuove didascalie, ritagli."
+  },
+  {
+   "n": 29,
+   "t": "Registra un coro",
+   "lvl": 3,
+   "time": "2 ore",
+   "doc": "Audio",
+   "d": "Registra un coro dal vivo: a una prova, in chiesa, allo stadio, a una festa."
+  },
+  {
+   "n": 30,
+   "t": "Sconosciuti mano nella mano",
+   "lvl": 2,
+   "time": "1 ora",
+   "doc": "Foto",
+   "d": "Fotografa due sconosciuti che si tengono per mano. Chiedi sempre il permesso."
+  },
+  {
+   "n": 31,
+   "t": "Il tempo con una persona alla fine della vita",
+   "lvl": 5,
+   "time": "Speciale",
+   "doc": "Testo",
+   "d": "Solo se nella tua vita c'è già questa situazione: passa del tempo con una persona alla fine della vita e scrivi cosa avete fatto insieme. Non è una cosa da cercare apposta."
+  },
+  {
+   "n": 32,
+   "t": "La scena di un film che ti ha fatta piangere",
+   "lvl": 1,
+   "time": "30 minuti",
+   "doc": "Disegno",
+   "d": "Disegna una scena di un film che ti ha fatto piangere."
+  },
+  {
+   "n": 33,
+   "t": "Fai una treccia a qualcuno",
+   "lvl": 1,
+   "time": "20 minuti",
+   "doc": "Foto",
+   "d": "Intreccia i capelli di qualcuno e fotografa la treccia."
+  },
+  {
+   "n": 34,
+   "t": "Un cartello di protesta, e protesta",
+   "lvl": 3,
+   "time": "2 ore",
+   "doc": "Foto",
+   "d": "Crea un cartello per una causa in cui credi e protesta davvero, anche da sola e per pochi minuti. Documenta dove e come."
+  },
+  {
+   "n": 35,
+   "t": "Chiedi alla tua famiglia cosa fai",
+   "lvl": 1,
+   "time": "30 minuti",
+   "doc": "Testo",
+   "d": "Chiedi ai tuoi familiari di descrivere cosa fai nella vita e trascrivi le loro risposte, così come sono."
+  },
+  {
+   "n": 36,
+   "t": "Un giardino in un posto inaspettato",
+   "lvl": 3,
+   "time": "Più giorni",
+   "doc": "Foto",
+   "d": "Fai crescere qualcosa dove nessuno se lo aspetta: in una scarpa, in una tazza, in una crepa. Ci vuole tempo, quindi semina subito."
+  },
+  {
+   "n": 37,
+   "t": "Scrivi una lite recente",
+   "lvl": 1,
+   "time": "30 minuti",
+   "doc": "Testo",
+   "d": "Trascrivi come un dialogo una discussione che hai avuto di recente."
+  },
+  {
+   "n": 38,
+   "t": "Recita la lite di qualcun altro",
+   "lvl": 2,
+   "time": "1 ora",
+   "doc": "Video",
+   "d": "Con un'altra persona, recitate la discussione scritta da qualcun altro (va benissimo quella della missione 37) e filmatevi."
+  },
+  {
+   "n": 39,
+   "t": "I tuoi genitori che si baciano",
+   "lvl": 1,
+   "time": "15 minuti",
+   "doc": "Foto",
+   "d": "Fotografa i tuoi genitori mentre si baciano. Se non è possibile, due persone importanti per te."
+  },
+  {
+   "n": 40,
+   "t": "Cura te stessa",
+   "lvl": 2,
+   "time": "1 ora",
+   "doc": "Testo",
+   "d": "Scegli un piccolo malessere, del corpo o dell'umore, e prova a curarlo con un rituale inventato da te. Racconta cosa hai fatto."
+  },
+  {
+   "n": 41,
+   "t": "Documenta il tuo punto calvo",
+   "lvl": 1,
+   "time": "15 minuti",
+   "doc": "Foto",
+   "d": "Fotografa un punto calvo. Se non ce l'hai, una parte di te che non vedi mai: la nuca, la pianta dei piedi."
+  },
+  {
+   "n": 42,
+   "t": "Cinque eventi del 1984",
+   "lvl": 1,
+   "time": "20 minuti",
+   "doc": "Testo",
+   "d": "Elenca cinque cose successe nel 1984, nel mondo o nella tua famiglia, possibilmente senza cercarle."
+  },
+  {
+   "n": 43,
+   "t": "La mostra dell'arte di casa tua",
+   "lvl": 2,
+   "time": "2 ore",
+   "doc": "Foto",
+   "d": "Fotografa quadri, poster e oggetti decorativi della casa dei tuoi e presentali come una mostra, con le didascalie."
+  },
+  {
+   "n": 44,
+   "t": "Inventa una missione",
+   "lvl": 1,
+   "time": "20 minuti",
+   "doc": "Testo",
+   "d": "Scrivi un nuovo compito nello stile del progetto: un'istruzione semplice, che chiunque potrebbe seguire."
+  },
+  {
+   "n": 45,
+   "t": "Rileggi il tuo libro preferito delle elementari",
+   "lvl": 3,
+   "time": "3 ore",
+   "doc": "Testo",
+   "d": "Rileggi il libro che amavi in quinta elementare e scrivi cosa ti sembra oggi."
+  },
+  {
+   "n": 46,
+   "t": "Disegna \"Cattedrale\" di Raymond Carver",
+   "lvl": 2,
+   "time": "1 ora e mezza",
+   "doc": "Disegno",
+   "d": "Leggi il racconto \"Cattedrale\" di Carver (è anche nella bibliografia di Scrittura creativa) e disegna la tua cattedrale. Chi arriva alla fine capisce come."
+  },
+  {
+   "n": 47,
+   "t": "Il film che ha fatto piangere qualcun altro",
+   "lvl": 3,
+   "time": "2 ore",
+   "doc": "Video",
+   "d": "Chiedi a qualcuno quale film l'ha fatto piangere e rimetti in scena quel momento."
+  },
+  {
+   "n": 48,
+   "t": "La canzone più triste",
+   "lvl": 3,
+   "time": "2 ore",
+   "doc": "Audio",
+   "d": "Scrivi e registra la canzone più triste che riesci."
+  },
+  {
+   "n": 49,
+   "t": "Disegna l'amico di un amico",
+   "lvl": 1,
+   "time": "30 minuti",
+   "doc": "Disegno",
+   "d": "Fatti descrivere da un amico un suo amico che non hai mai visto e disegnalo solo da quelle parole."
+  },
+  {
+   "n": 50,
+   "t": "Una foto col flash sotto il letto",
+   "lvl": 1,
+   "time": "5 minuti",
+   "doc": "Foto",
+   "d": "Infila la fotocamera sotto il letto e scatta col flash, senza guardare prima."
+  },
+  {
+   "n": 51,
+   "t": "Cosa fare del tuo corpo dopo",
+   "lvl": 2,
+   "time": "30 minuti",
+   "doc": "Testo",
+   "d": "Scrivi cosa vorresti che succedesse al tuo corpo dopo la morte. Solo se te la senti."
+  },
+  {
+   "n": 52,
+   "t": "La telefonata che vorresti fare",
+   "lvl": 1,
+   "time": "30 minuti",
+   "doc": "Testo",
+   "d": "Scrivi come un copione la telefonata che vorresti fare a qualcuno."
+  },
+  {
+   "n": 53,
+   "t": "Consigli a te stessa nel passato",
+   "lvl": 1,
+   "time": "20 minuti",
+   "doc": "Testo",
+   "d": "Scrivi i consigli che daresti a te stessa in un momento preciso del passato."
+  },
+  {
+   "n": 54,
+   "t": "Disegna la notizia",
+   "lvl": 1,
+   "time": "30 minuti",
+   "doc": "Disegno",
+   "d": "Scegli una notizia di oggi e disegnala."
+  },
+  {
+   "n": 55,
+   "t": "Un vestito che conta",
+   "lvl": 1,
+   "time": "20 minuti",
+   "doc": "Foto + testo",
+   "d": "Fotografa un vestito legato a un momento importante e scrivi perché."
+  },
+  {
+   "n": 56,
+   "t": "Il ritratto dei desideri di un'amica",
+   "lvl": 2,
+   "time": "1 ora e mezza",
+   "doc": "Disegno o collage",
+   "d": "Chiedi a un'amica cosa desidera e fai un ritratto che contenga i suoi desideri."
+  },
+  {
+   "n": 57,
+   "t": "Il lipsync di una canzone di qualcuno",
+   "lvl": 3,
+   "time": "2 ore",
+   "doc": "Video",
+   "d": "Registra una canzone cantata da una persona timida che conosci, poi fai il lipsync sopra la sua voce e filmalo."
+  },
+  {
+   "n": 58,
+   "t": "Il suono che ti tiene sveglia",
+   "lvl": 1,
+   "time": "10 minuti",
+   "doc": "Audio",
+   "d": "Registra il suono che ti tiene sveglia la notte."
+  },
+  {
+   "n": 59,
+   "t": "Intervista chi ha vissuto una guerra",
+   "lvl": 4,
+   "time": "Mezza giornata",
+   "doc": "Audio o testo",
+   "d": "Intervista una persona che ha vissuto una guerra. Con delicatezza, con il suo consenso, lasciandola libera di non rispondere."
+  },
+  {
+   "n": 60,
+   "t": "Il comunicato stampa di una cosa normale",
+   "lvl": 1,
+   "time": "30 minuti",
+   "doc": "Testo",
+   "d": "Scrivi un comunicato stampa su qualcosa di banale successo oggi, con il tono di una grande notizia."
+  },
+  {
+   "n": 61,
+   "t": "Il tuo governo ideale",
+   "lvl": 2,
+   "time": "1 ora",
+   "doc": "Testo",
+   "d": "Descrivi come sarebbe il tuo governo ideale: chi decide, come, su cosa."
+  },
+  {
+   "n": 62,
+   "t": "Una targa pubblica educativa",
+   "lvl": 3,
+   "time": "2 ore",
+   "doc": "Foto",
+   "d": "Progetta una targa che spiega qualcosa di un luogo e installala per un po' in quel luogo, poi fotografala."
+  },
+  {
+   "n": 63,
+   "t": "Uno striscione d'incoraggiamento",
+   "lvl": 2,
+   "time": "1 ora e mezza",
+   "doc": "Foto",
+   "d": "Realizza uno striscione con una frase d'incoraggiamento e appendilo dove qualcuno lo vedrà."
+  },
+  {
+   "n": 64,
+   "t": "Insegnaci un esercizio",
+   "lvl": 1,
+   "time": "20 minuti",
+   "doc": "Video o testo",
+   "d": "Spiega passo passo un esercizio che fai, del corpo o della mente, in un video o per iscritto."
+  },
+  {
+   "n": 65,
+   "t": "La telefonata che qualcun altro vorrebbe fare",
+   "lvl": 2,
+   "time": "1 ora",
+   "doc": "Video o audio",
+   "d": "Prendi il copione della missione 52 scritto da un'altra persona e recitalo."
+  },
+  {
+   "n": 66,
+   "t": "La guida naturalistica del tuo cortile",
+   "lvl": 3,
+   "time": "3 ore",
+   "doc": "Grafica",
+   "d": "Cataloga piante, insetti e oggetti del tuo cortile o balcone come in una guida naturalistica."
+  },
+  {
+   "n": 67,
+   "t": "Ripara qualcosa",
+   "lvl": 2,
+   "time": "1 ora",
+   "doc": "Foto",
+   "d": "Ripara un oggetto rotto e documenta il prima e il dopo."
+  },
+  {
+   "n": 68,
+   "t": "Senti la notizia",
+   "lvl": 2,
+   "time": "1 ora",
+   "doc": "Foto o video",
+   "d": "Scegli una notizia e trova un modo di sentirla col corpo, con un gesto o un'azione. Documentalo."
+  },
+  {
+   "n": 69,
+   "t": "In cima a un albero",
+   "lvl": 2,
+   "time": "1 ora",
+   "doc": "Foto",
+   "d": "Arrampicati in cima a un albero e fotografa la vista. Scegli un albero sicuro."
+  },
+  {
+   "n": 70,
+   "t": "Dì addio",
+   "lvl": 1,
+   "time": "30 minuti",
+   "doc": "Testo o audio",
+   "d": "Scrivi o registra un addio, a qualcosa o a qualcuno."
+  }
+ ],
+ "missionsDeadline": "2026-12-16T23:59:00+01:00"
 }

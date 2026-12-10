@@ -329,6 +329,50 @@ a:hover > .circle, button:hover > .circle, .circle:hover{transform:rotate(45deg)
 .tx-saved .it button.open{margin-left:auto}
 @media (max-width:760px){.tx-body{font-size:18px}.tx-actions{margin-left:0;width:100%}.tx-actions button{flex:1}}
 
+
+/* missioni Miranda July */
+.mhero{display:grid;grid-template-columns:1.2fr 1fr 1.3fr;gap:var(--gap);align-items:stretch}
+.mbox{background:var(--dark-2);border-radius:var(--r-l);padding:18px 20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.mbox h6{font-size:13px;color:#8c8c8c;font-weight:600}
+.mrank{font-size:30px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.mxp{font-size:14px;color:#bdbdbd}
+.mxp b{color:#fff}
+.mbar{height:10px;border-radius:999px;background:#333;overflow:hidden}
+.mbar i{display:block;height:100%;background:var(--red);border-radius:999px;transition:width .5s}
+.mcount{font-size:56px;font-weight:700;letter-spacing:-.05em;line-height:.9;color:var(--red-2);font-variant-numeric:tabular-nums}
+.mcount small{font-size:.38em;letter-spacing:-.02em;margin:0 .2em 0 .05em;color:#fff;opacity:.8}
+.mday{cursor:pointer}
+.mday b{font-size:20px;font-weight:700;letter-spacing:-.02em;line-height:1.15}
+.mday .row{display:flex;gap:6px;align-items:center;margin-top:auto;flex-wrap:wrap}
+.mday .reroll{margin-left:auto;height:34px;padding:0 14px;border-radius:999px;background:#333;color:#fff;font-size:12px;font-weight:600}
+.mfilters{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.mfilters .sp{flex:1}
+.mgrid{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:var(--gap)}
+.mc{background:var(--card);border-radius:var(--r-l);padding:16px 16px 14px;text-align:left;display:flex;flex-direction:column;gap:10px;min-height:170px;position:relative;transition:background .2s,color .2s}
+.mc .num{font-size:30px;font-weight:700;letter-spacing:-.04em;line-height:1;color:#cfcfcf}
+.mc h4{font-size:16px;font-weight:700;letter-spacing:-.015em;line-height:1.2}
+.mc .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:auto}
+.mc .tag{height:24px;font-size:11px}
+.mc .lv{position:absolute;top:14px;right:14px;display:flex;gap:3px}
+.mc .lv i{width:7px;height:7px;border-radius:50%;background:var(--line)}
+.mc .lv i.on{background:var(--red)}
+.mc:hover{background:var(--ink);color:var(--inv)}
+.mc:hover .num{color:#555}
+.mc:hover .tag{background:#262626;color:#fff}
+.mc.done{background:var(--red);color:#fff}
+.mc.done .num{color:rgba(255,255,255,.55)}
+.mc.done .tag{background:rgba(255,255,255,.2);color:#fff}
+.mc.done .lv i{background:rgba(255,255,255,.35)}.mc.done .lv i.on{background:#fff}
+.mc.done::after{content:"";position:absolute;right:14px;bottom:14px;width:26px;height:26px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='%23e3001b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.mcredit{grid-column:1/-1;font-size:12px;color:var(--mute);margin-top:4px}
+.mcredit a{text-decoration:underline;text-underline-offset:3px}
+.xp-pop{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--red);color:#fff;font-weight:800;font-size:22px;padding:12px 22px;border-radius:999px;z-index:80;pointer-events:none;animation:xp 1.4s ease forwards}
+@keyframes xp{0%{opacity:0;transform:translate(-50%,20px) scale(.9)}15%{opacity:1;transform:translate(-50%,0) scale(1.05)}70%{opacity:1}100%{opacity:0;transform:translate(-50%,-30px)}}
+.mnote{width:100%;min-height:90px;background:#141414;color:#fff;border:1px solid #333;border-radius:14px;padding:12px;font:500 14px/1.4 var(--f);resize:vertical}
+.mdone-btn{width:100%;height:52px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;font-size:15px;margin-bottom:10px}
+.mdone-btn.undo{background:#262626}
+@media (max-width:960px){.mhero{grid-template-columns:1fr}}
+
 footer{margin-top:28px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute);padding:0 6px}
 
 /* drawer materia */
@@ -383,7 +427,12 @@ footer{margin-top:28px;display:flex;justify-content:space-between;gap:12px;flex-
   .app{grid-template-columns:1fr}
   .rail{position:fixed;top:auto;bottom:0;left:0;right:0;height:auto;flex-direction:row;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);z-index:30;justify-content:center}
   .rail .logo{display:none}
-  .rail nav{flex-direction:row;margin:0}
+  .rail nav{flex-direction:row;margin:0;gap:6px}
+  .rail .rbtn{width:42px;height:42px}
+  .mfilters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .mfilters .chip{flex:none}
+  .mgrid{grid-template-columns:1fr 1fr}
+  .mc{min-height:150px}
   .rail .rbtn .tip{display:none}
   .rail .themeb{display:none}
   main{padding:14px 14px 110px}
@@ -422,6 +471,7 @@ footer{margin-top:28px;display:flex;justify-content:space-between;gap:12px;flex-
       <a class="rbtn on" href="#top" data-sec="oggi" aria-label="Oggi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span class="tip">Oggi</span></a>
       <a class="rbtn" href="#settimana" data-sec="settimana" aria-label="Settimana"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="tip">Settimana</span></a>
       <a class="rbtn" href="#assenze" data-sec="assenze" aria-label="Assenze"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span class="tip">Assenze</span></a>
+      <a class="rbtn" href="#missioni" data-sec="missioni" aria-label="Missioni"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.6 5.6 6 .6-4.5 4 1.3 6L12 16.3 6.6 19.2l1.3-6-4.5-4 6-.6z"/></svg><span class="tip">Missioni Miranda July</span></a>
       <a class="rbtn" href="#materie" data-sec="materie" aria-label="Materie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg><span class="tip">Materie</span></a>
       <a class="rbtn" href="#regole" data-sec="regole" aria-label="Regole"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg><span class="tip">Regole e documenti</span></a>
       <a class="rbtn" href="#link" data-sec="link" aria-label="Link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="tip">Link ufficiali</span></a>
@@ -487,6 +537,16 @@ footer{margin-top:28px;display:flex;justify-content:space-between;gap:12px;flex-
         <div id="absList"></div>
         <div class="abs-foot" id="absFoot">Oltre il limite serve una richiesta in segreteria didattica per gravi motivi, e decide il Coordinatore Accademico (Regolamento didattico, art. 5.7 e 5.8).</div>
       </section>
+
+      <div class="sec-t" id="missioni"><h2>Missioni Miranda July</h2><span class="count num" id="mCountLbl"></span></div>
+      <section class="card k sp12"><div class="mhero">
+        <div class="mbox"><h6>Il tuo livello</h6><div class="mrank" id="mRank"></div><div class="mxp" id="mXp"></div><div class="mbar"><i id="mBar"></i></div><div class="mxp" id="mDone"></div></div>
+        <div class="mbox"><h6 id="mDeadLbl">Tempo rimasto</h6><div class="mcount" id="mCount"></div><div class="mxp" id="mPace"></div></div>
+        <div class="mbox mday" id="mDay"></div>
+      </div></section>
+      <div class="mfilters" id="mFilters"></div>
+      <div class="mgrid" id="mGrid"></div>
+      <p class="mcredit">Dal progetto <a href="https://learningtoloveyoumore.com" target="_blank" rel="noopener">Learning to Love You More</a> di Miranda July e Harrell Fletcher (2002–2009). Spiegazioni riscritte in italiano. I progressi restano salvati solo su questo dispositivo.</p>
 
       <div class="sec-t" id="materie"><h2>Materie</h2><span class="count num">9 materie</span>
         <div class="chips" id="subChips" style="margin-left:auto"></div>
@@ -908,6 +968,78 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-tx]'
 window.addEventListener('beforeunload', e => { if (txOn || txNeedSave()) { e.preventDefault(); e.returnValue = ''; } });
 if (location.hash === '#trascrivi') setTimeout(() => openTx(), 50);
 
+
+/* missioni Miranda July: gioco a livelli, progressi salvati solo sul dispositivo */
+const MS = D.missions || [];
+const LV = {1: ['Riscaldamento', 10], 2: ['Esplorazione', 25], 3: ['Laboratorio', 50], 4: ['Boss', 100], 5: ['Speciali', 150]};
+const RANKS = [[0, 'Primo passo'], [60, 'Scaldamotori'], [200, 'In movimento'], [450, 'Full gas'], [900, 'Turbo'], [1600, 'Leggenda di Miranda']];
+let MST = {done: {}, notes: {}, day: null};
+try { MST = Object.assign(MST, JSON.parse(localStorage.getItem('fg-missioni') || '{}')); } catch (e) {}
+const mSave = () => { try { localStorage.setItem('fg-missioni', JSON.stringify(MST)); } catch (e) {} };
+let mLvl = 0, mHide = false;
+const mXp = () => MS.reduce((a, m) => a + (MST.done[m.n] ? LV[m.lvl][1] : 0), 0);
+const mRankOf = xp => { let r = RANKS[0], nx = null; for (let i = 0; i < RANKS.length; i++) if (xp >= RANKS[i][0]) { r = RANKS[i]; nx = RANKS[i + 1] || null; } return [r, nx]; };
+function mPickDay(force) {
+  const todo = MS.filter(m => !MST.done[m.n] && m.lvl <= 2);
+  const pool = todo.length ? todo : MS.filter(m => !MST.done[m.n]);
+  if (!pool.length) { MST.day = null; return; }
+  if (force || !MST.day || MST.done[MST.day.n] || MST.day.date !== dayKey(new Date())) MST.day = {n: pool[Math.floor(Math.random() * pool.length)].n, date: dayKey(new Date())};
+  mSave();
+}
+function renderMissions() {
+  if (!MS.length) return;
+  const xp = mXp(), [rank, next] = mRankOf(xp), nDone = MS.filter(m => MST.done[m.n]).length;
+  $('#mCountLbl').textContent = `${nDone} su ${MS.length}`;
+  $('#mRank').textContent = rank[1];
+  $('#mXp').innerHTML = next ? `<b class="num">${xp} XP</b> · ne mancano ${next[0] - xp} per <b>${next[1]}</b>` : `<b class="num">${xp} XP</b> · livello massimo`;
+  $('#mBar').style.width = (next ? (xp - rank[0]) / (next[0] - rank[0]) * 100 : 100) + '%';
+  $('#mDone').textContent = Object.entries(LV).map(([l, [n]]) => `${n} ${MS.filter(m => m.lvl == l && MST.done[m.n]).length}/${MS.filter(m => m.lvl == l).length}`).join(' · ');
+  mPickDay(false);
+  const dm = MST.day && MS.find(m => m.n === MST.day.n);
+  $('#mDay').innerHTML = dm ? `<h6>Missione del giorno</h6><b>#${dm.n} ${esc(dm.t)}</b><div class="mxp">${esc(dm.time)} · ${esc(dm.doc)} · +${LV[dm.lvl][1]} XP</div><div class="row"><span class="tag" style="background:var(--red);color:#fff">${LV[dm.lvl][0]}</span><button class="reroll" id="mReroll">Un'altra</button></div>` : `<h6>Missione del giorno</h6><b>Le hai fatte tutte. Leggenda.</b>`;
+  $('#mDay').onclick = e => { if (e.target.id === 'mReroll') { e.stopPropagation(); mPickDay(true); renderMissions(); } else if (dm) openMission(dm.n); };
+  $('#mFilters').innerHTML = [`<button class="chip ${mLvl === 0 ? 'on' : ''}" data-l="0">Tutti i livelli</button>`, ...Object.entries(LV).map(([l, [n, x]]) => `<button class="chip ${mLvl == l ? 'on' : ''}" data-l="${l}">${l}. ${n} <span style="opacity:.6">${x} XP</span></button>`), '<span class="sp"></span>', `<button class="chip ${mHide ? 'on' : ''}" id="mHide">Nascondi fatte</button>`].join('');
+  $$('#mFilters [data-l]').forEach(b => b.onclick = () => { mLvl = +b.dataset.l; renderMissions(); });
+  $('#mHide').onclick = () => { mHide = !mHide; renderMissions(); };
+  $('#mGrid').innerHTML = MS.filter(m => (!mLvl || m.lvl === mLvl) && (!mHide || !MST.done[m.n])).map(m => `<button class="mc ${MST.done[m.n] ? 'done' : ''}" data-n="${m.n}" aria-label="Missione ${m.n}: ${esc(m.t)}${MST.done[m.n] ? ', fatta' : ''}">
+      <span class="lv">${[1,2,3,4,5].map(i => `<i class="${i <= m.lvl ? 'on' : ''}"></i>`).join('')}</span>
+      <span class="num">${String(m.n).padStart(2, '0')}</span><h4>${esc(m.t)}</h4>
+      <span class="tags"><span class="tag">${esc(m.time)}</span><span class="tag">${esc(m.doc)}</span></span></button>`).join('') || '<div class="emptyw" style="grid-column:1/-1">Nessuna missione da fare in questo livello. Ottimo lavoro.</div>';
+  $$('#mGrid .mc').forEach(b => b.onclick = () => openMission(+b.dataset.n));
+}
+function mTick() {
+  if (!MS.length || !D.missionsDeadline) return;
+  const end = new Date(D.missionsDeadline), ms = end - new Date();
+  const left = MS.filter(m => !MST.done[m.n]).length;
+  if (ms <= 0) { $('#mCount').textContent = 'Finito'; $('#mPace').textContent = 'La scadenza del ' + fS.format(end) + ' è passata.'; return; }
+  $('#mDeadLbl').textContent = 'Tempo fino al ' + fS.format(end);
+  $('#mCount').innerHTML = cd(ms);
+  const days = Math.max(1, Math.ceil(ms / 864e5));
+  $('#mPace').textContent = left ? `Per farle tutte: circa ${Math.ceil(left / days)} al giorno. Parti dal Riscaldamento.` : 'Tutte fatte!';
+}
+function openMission(n) {
+  const m = MS.find(x => x.n === n), done = !!MST.done[n];
+  $('#drawer .dr-top .tag').textContent = 'Missione ' + n;
+  $('#drBody').innerHTML = `<h3 id="drTitle">${esc(m.t)}</h3>
+    <div class="tags"><span class="tag" style="background:var(--red)">${LV[m.lvl][0]}</span><span class="tag">+${LV[m.lvl][1]} XP</span><span class="tag">${esc(m.time)}</span><span class="tag">${esc(m.doc)}</span></div>
+    <button class="mdone-btn ${done ? 'undo' : ''}" id="mToggle">${done ? 'Fatta ✓ · tocca per annullare' : 'Segna come fatta'}</button>
+    <div class="dr-box"><h6>La missione</h6><p class="txt">${esc(m.d)}</p></div>
+    <div class="dr-box"><h6>Come documentarla</h6><p class="txt">${esc(m.doc)}. Salva il risultato con il numero della missione nel nome del file, per esempio "LTLYM ${String(n).padStart(2, '0')}".</p></div>
+    <div class="dr-box"><h6>I tuoi appunti</h6><textarea class="mnote" id="mNote" placeholder="Idee, dove l'hai fatta, cosa è successo">${esc(MST.notes[n] || '')}</textarea></div>
+    ${done ? `<p class="note" style="color:#8c8c8c;font-size:13px">Completata ${fDay.format(new Date(MST.done[n]))}.</p>` : ''}`;
+  $('#mNote').oninput = e => { MST.notes[n] = e.target.value; mSave(); };
+  $('#mToggle').onclick = () => {
+    if (MST.done[n]) delete MST.done[n];
+    else { MST.done[n] = new Date().toISOString(); xpPop('+' + LV[m.lvl][1] + ' XP'); }
+    mSave(); renderMissions(); openMission(n);
+  };
+  $('#drawer').classList.add('on'); $('#scrim').classList.add('on'); $('#drClose').focus();
+}
+function xpPop(t) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const el = document.createElement('div'); el.className = 'xp-pop'; el.textContent = t; document.body.appendChild(el); setTimeout(() => el.remove(), 1500);
+}
+
 /* regole */
 let rv = 'faq';
 function renderRules() {
@@ -942,6 +1074,7 @@ const IDX = [
   ...D.faq.map((f, i) => ({t: f.q, k: 'Domanda', q: f.q + ' ' + f.a, go: () => { if (rv !== 'faq') $('#ruleTabs button[data-v=faq]').click(); const el = $$('.qa details')[i]; el.open = true; el.scrollIntoView({block:'center', behavior:'smooth'}); }})),
   ...D.docs.map(d => ({t: d.name, k: 'Documento', q: d.name + ' ' + d.note + ' ' + d.ver, go: () => { $('#ruleTabs button[data-v=docs]').click(); $('#regole').scrollIntoView({behavior:'smooth'}); }})),
   ...DL.map((d, i) => ({t: d.title, k: 'Consegna, ' + whenTxt(d), q: [d.title, d.subject, d.note].join(' '), go: () => openDeadline(i)})),
+  ...(D.missions || []).map(m => ({t: '#' + m.n + ' ' + m.t, k: 'Missione Miranda July', q: m.t + ' ' + m.d + ' miranda july missione', go: () => openMission(m.n)})),
   ...D.links.map(l => ({t: l.name, k: 'Link', q: l.name + ' ' + l.desc, go: () => window.open(l.url, '_blank', 'noopener')})),
   ...EV.filter(e => !e.allDay && e.start > new Date()).slice(0, 40).map(e => ({t: e.name + (e.unit ? ', ' + e.unit.toLowerCase() : ''), k: cap(fDS.format(e.start)) + ', ' + fT.format(e.start), q: [e.name, e.who, e.room, e.site].join(' '), go: () => { wk = monday(dayKey(e.start)); renderWeek(); $('#settimana').scrollIntoView({behavior:'smooth'}); }}))
 ];
@@ -975,10 +1108,10 @@ $('#theme').onclick = () => { root.dataset.theme = root.dataset.theme === 'dark'
 
 /* barra laterale attiva */
 const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) $$('.rail nav a').forEach(a => a.classList.toggle('on', a.dataset.sec === en.target.id)); }), {rootMargin: '-40% 0px -55% 0px'});
-['oggi','settimana','assenze','materie','regole','link'].forEach(id => io.observe(document.getElementById(id)));
+['oggi','settimana','assenze','missioni','materie','regole','link'].forEach(id => io.observe(document.getElementById(id)));
 
-renderStats(); renderAbs(); renderNow(); renderWeek(); renderNews(); renderSubjects(); renderRules(); renderLinks();
-setInterval(renderNow, 1000);
+renderStats(); renderAbs(); renderMissions(); mTick(); renderNow(); renderWeek(); renderNews(); renderSubjects(); renderRules(); renderLinks();
+setInterval(() => { renderNow(); mTick(); }, 1000);
 })();
 </script>
 </body>
