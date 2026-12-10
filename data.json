@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T03:09:40Z",
+ "generatedAt": "2026-12-10T03:43:53Z",
  "links": [
   {
    "name": "Campus",
@@ -1305,6 +1305,13 @@
    "FONDAMENTI DI MARKETING CULTURALE",
    "ROOM 6 - Torino San Quintino 39",
    "GALLINA FILIPPO GIUSEPPE"
+  ],
+  [
+   "2027-05-08T22:00:00Z",
+   "2027-05-09T21:59:59Z",
+   "La Festa della Mamma",
+   "",
+   ""
   ]
  ],
  "deadlines": [
@@ -1315,6 +1322,14 @@
    "url": null,
    "note": "Un solo file, chiamato Cognome_LAB2 (.doc, .docx, .rtf, .pdf, .pages o .odt).\n1. Esercitazione 1 rivista: correggi ortografia e punteggiatura seguendo i commenti al testo di Arianna letto a inizio lezione 2.\n2. Qualche riga vuota o un'interruzione di pagina.\n3. Esercitazione 2: scheda del protagonista (identikit, desiderio, difetto, segreto) + un testo di circa 1500 battute.\nRegole del testo: scena quotidiana e ordinaria; non nominare mai desiderio, difetto o segreto; niente aggettivi psicologici (ansioso, triste, arrabbiato...); quello che fai emergere dell'iceberg deve uscire senza spiegoni, attraverso gli oggetti che il protagonista tocca, evita o tiene in mano e quello che guarda o evita di guardare. Meglio evitare dialoghi e soliloqui.",
    "subject": "Seminari interdisciplinari"
+  },
+  {
+   "title": "Metodologia della progettazione (Gui): da preparare per la lezione",
+   "date": "2027-01-11T15:15:00.000+01:00",
+   "type": "Consegna",
+   "url": null,
+   "note": "Da portare alla lezione di lunedì 11 gennaio con Damiano Gui:\n1. Ricerca di benchmark.\n2. Interviste, per chi non le ha ancora fatte.\n3. Finalizzare l'organizzazione.",
+   "subject": "Metodologia della progettazione"
   }
  ],
  "news": [],
