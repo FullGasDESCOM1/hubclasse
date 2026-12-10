@@ -352,7 +352,8 @@ a:hover > .circle, button:hover > .circle, .circle:hover{transform:rotate(45deg)
 .mc .num{font-size:30px;font-weight:700;letter-spacing:-.04em;line-height:1;color:#cfcfcf}
 .mc h4{font-size:16px;font-weight:700;letter-spacing:-.015em;line-height:1.2}
 .mc .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:auto}
-.mc .tag{height:24px;font-size:11px}
+.mc .tag{height:24px;font-size:11px;max-width:100%;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:inline-block;line-height:24px}
+.mc .tags{min-width:0;overflow:hidden}
 .mc .lv{position:absolute;top:14px;right:14px;display:flex;gap:3px}
 .mc .lv i{width:7px;height:7px;border-radius:50%;background:var(--line)}
 .mc .lv i.on{background:var(--red)}
@@ -546,7 +547,7 @@ footer{margin-top:28px;display:flex;justify-content:space-between;gap:12px;flex-
       </div></section>
       <div class="mfilters" id="mFilters"></div>
       <div class="mgrid" id="mGrid"></div>
-      <p class="mcredit">Dal progetto <a href="https://learningtoloveyoumore.com" target="_blank" rel="noopener">Learning to Love You More</a> di Miranda July e Harrell Fletcher (2002–2009). Spiegazioni riscritte in italiano. I progressi restano salvati solo su questo dispositivo.</p>
+      <p class="mcredit">Le 24 attività scelte da Carlo Zoratti per l'Autoritratto (Metodologia della progettazione), dal progetto <a href="https://learningtoloveyoumore.com" target="_blank" rel="noopener">Learning to Love You More</a> di Miranda July e Harrell Fletcher. Istruzioni spiegate in italiano: se hai un dubbio fa fede la <a href="https://hot-walker-8db.notion.site/Programma-Corso-26-27-40c2cb19b10c803d840de28974643506" target="_blank" rel="noopener">pagina del corso</a>. I progressi restano salvati solo su questo dispositivo.</p>
 
       <div class="sec-t" id="materie"><h2>Materie</h2><span class="count num">9 materie</span>
         <div class="chips" id="subChips" style="margin-left:auto"></div>
@@ -972,7 +973,7 @@ if (location.hash === '#trascrivi') setTimeout(() => openTx(), 50);
 /* missioni Miranda July: gioco a livelli, progressi salvati solo sul dispositivo */
 const MS = D.missions || [];
 const LV = {1: ['Riscaldamento', 10], 2: ['Esplorazione', 25], 3: ['Laboratorio', 50], 4: ['Boss', 100], 5: ['Speciali', 150]};
-const RANKS = [[0, 'Primo passo'], [60, 'Scaldamotori'], [200, 'In movimento'], [450, 'Full gas'], [900, 'Turbo'], [1600, 'Leggenda di Miranda']];
+const RANKS = [[0, 'Primo passo'], [50, 'Scaldamotori'], [150, 'In movimento'], [350, 'Full gas'], [600, 'Turbo'], [945, 'Leggenda di Miranda']];
 let MST = {done: {}, notes: {}, day: null};
 try { MST = Object.assign(MST, JSON.parse(localStorage.getItem('fg-missioni') || '{}')); } catch (e) {}
 const mSave = () => { try { localStorage.setItem('fg-missioni', JSON.stringify(MST)); } catch (e) {} };
@@ -980,7 +981,7 @@ let mLvl = 0, mHide = false;
 const mXp = () => MS.reduce((a, m) => a + (MST.done[m.n] ? LV[m.lvl][1] : 0), 0);
 const mRankOf = xp => { let r = RANKS[0], nx = null; for (let i = 0; i < RANKS.length; i++) if (xp >= RANKS[i][0]) { r = RANKS[i]; nx = RANKS[i + 1] || null; } return [r, nx]; };
 function mPickDay(force) {
-  const todo = MS.filter(m => !MST.done[m.n] && m.lvl <= 2);
+  const todo = MS.filter(m => !MST.done[m.n] && m.lvl <= 2 && m.n !== 36);
   const pool = todo.length ? todo : MS.filter(m => !MST.done[m.n]);
   if (!pool.length) { MST.day = null; return; }
   if (force || !MST.day || MST.done[MST.day.n] || MST.day.date !== dayKey(new Date())) MST.day = {n: pool[Math.floor(Math.random() * pool.length)].n, date: dayKey(new Date())};
@@ -993,12 +994,12 @@ function renderMissions() {
   $('#mRank').textContent = rank[1];
   $('#mXp').innerHTML = next ? `<b class="num">${xp} XP</b> · ne mancano ${next[0] - xp} per <b>${next[1]}</b>` : `<b class="num">${xp} XP</b> · livello massimo`;
   $('#mBar').style.width = (next ? (xp - rank[0]) / (next[0] - rank[0]) * 100 : 100) + '%';
-  $('#mDone').textContent = Object.entries(LV).map(([l, [n]]) => `${n} ${MS.filter(m => m.lvl == l && MST.done[m.n]).length}/${MS.filter(m => m.lvl == l).length}`).join(' · ');
+  $('#mDone').textContent = Object.entries(LV).filter(([l]) => MS.some(m => m.lvl == l)).map(([l, [n]]) => `${n} ${MS.filter(m => m.lvl == l && MST.done[m.n]).length}/${MS.filter(m => m.lvl == l).length}`).join(' · ');
   mPickDay(false);
   const dm = MST.day && MS.find(m => m.n === MST.day.n);
   $('#mDay').innerHTML = dm ? `<h6>Missione del giorno</h6><b>#${dm.n} ${esc(dm.t)}</b><div class="mxp">${esc(dm.time)} · ${esc(dm.doc)} · +${LV[dm.lvl][1]} XP</div><div class="row"><span class="tag" style="background:var(--red);color:#fff">${LV[dm.lvl][0]}</span><button class="reroll" id="mReroll">Un'altra</button></div>` : `<h6>Missione del giorno</h6><b>Le hai fatte tutte. Leggenda.</b>`;
   $('#mDay').onclick = e => { if (e.target.id === 'mReroll') { e.stopPropagation(); mPickDay(true); renderMissions(); } else if (dm) openMission(dm.n); };
-  $('#mFilters').innerHTML = [`<button class="chip ${mLvl === 0 ? 'on' : ''}" data-l="0">Tutti i livelli</button>`, ...Object.entries(LV).map(([l, [n, x]]) => `<button class="chip ${mLvl == l ? 'on' : ''}" data-l="${l}">${l}. ${n} <span style="opacity:.6">${x} XP</span></button>`), '<span class="sp"></span>', `<button class="chip ${mHide ? 'on' : ''}" id="mHide">Nascondi fatte</button>`].join('');
+  $('#mFilters').innerHTML = [`<button class="chip ${mLvl === 0 ? 'on' : ''}" data-l="0">Tutti i livelli</button>`, ...Object.entries(LV).filter(([l]) => MS.some(m => m.lvl == l)).map(([l, [n, x]]) => `<button class="chip ${mLvl == l ? 'on' : ''}" data-l="${l}">${l}. ${n} <span style="opacity:.6">${x} XP</span></button>`), '<span class="sp"></span>', `<button class="chip ${mHide ? 'on' : ''}" id="mHide">Nascondi fatte</button>`].join('');
   $$('#mFilters [data-l]').forEach(b => b.onclick = () => { mLvl = +b.dataset.l; renderMissions(); });
   $('#mHide').onclick = () => { mHide = !mHide; renderMissions(); };
   $('#mGrid').innerHTML = MS.filter(m => (!mLvl || m.lvl === mLvl) && (!mHide || !MST.done[m.n])).map(m => `<button class="mc ${MST.done[m.n] ? 'done' : ''}" data-n="${m.n}" aria-label="Missione ${m.n}: ${esc(m.t)}${MST.done[m.n] ? ', fatta' : ''}">
@@ -1012,10 +1013,10 @@ function mTick() {
   const end = new Date(D.missionsDeadline), ms = end - new Date();
   const left = MS.filter(m => !MST.done[m.n]).length;
   if (ms <= 0) { $('#mCount').textContent = 'Finito'; $('#mPace').textContent = 'La scadenza del ' + fS.format(end) + ' è passata.'; return; }
-  $('#mDeadLbl').textContent = 'Tempo fino al ' + fS.format(end);
+  $('#mDeadLbl').textContent = 'Fino alla lezione del ' + fS.format(end) + ', ' + fT.format(end);
   $('#mCount').innerHTML = cd(ms);
   const days = Math.max(1, Math.ceil(ms / 864e5));
-  $('#mPace').textContent = left ? `Per farle tutte: circa ${Math.ceil(left / days)} al giorno. Parti dal Riscaldamento.` : 'Tutte fatte!';
+  $('#mPace').textContent = left ? `Ne mancano ${left}: circa ${Math.ceil(left / days)} al giorno. Il prof le vuole tutte.` : 'Tutte fatte!';
 }
 function openMission(n) {
   const m = MS.find(x => x.n === n), done = !!MST.done[n];
@@ -1024,7 +1025,8 @@ function openMission(n) {
     <div class="tags"><span class="tag" style="background:var(--red)">${LV[m.lvl][0]}</span><span class="tag">+${LV[m.lvl][1]} XP</span><span class="tag">${esc(m.time)}</span><span class="tag">${esc(m.doc)}</span></div>
     <button class="mdone-btn ${done ? 'undo' : ''}" id="mToggle">${done ? 'Fatta ✓ · tocca per annullare' : 'Segna come fatta'}</button>
     <div class="dr-box"><h6>La missione</h6><p class="txt">${esc(m.d)}</p></div>
-    <div class="dr-box"><h6>Come documentarla</h6><p class="txt">${esc(m.doc)}. Salva il risultato con il numero della missione nel nome del file, per esempio "LTLYM ${String(n).padStart(2, '0')}".</p></div>
+    <div class="dr-box"><h6>Cosa consegnare</h6><p class="txt">${esc(m.doc)}.</p></div>
+    ${D.missionsInfo ? `<div class="dr-box"><h6>Come consegnarla</h6><p class="txt">${esc(D.missionsInfo.deliver)}</p></div>` : ''}
     <div class="dr-box"><h6>I tuoi appunti</h6><textarea class="mnote" id="mNote" placeholder="Idee, dove l'hai fatta, cosa è successo">${esc(MST.notes[n] || '')}</textarea></div>
     ${done ? `<p class="note" style="color:#8c8c8c;font-size:13px">Completata ${fDay.format(new Date(MST.done[n]))}.</p>` : ''}`;
   $('#mNote').oninput = e => { MST.notes[n] = e.target.value; mSave(); };
