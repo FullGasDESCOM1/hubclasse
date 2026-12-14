@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T03:44:47Z",
+ "generatedAt": "2026-12-14T03:37:52Z",
  "links": [
   {
    "name": "Campus",
@@ -1319,6 +1319,13 @@
    "COMPUTER GRAPHIC - UNITA' DIDATTICA 2",
    "ROOM 302 - Torino Nizza 18",
    "CAGLIERO PAOLO"
+  ],
+  [
+   "2027-05-12T09:45:00Z",
+   "2027-05-12T12:45:00Z",
+   "COMPUTER GRAPHIC - UNITA' DIDATTICA 1",
+   "ROOM 403 - Torino Nizza 18",
+   "LAMPIS MARCO"
   ]
  ],
  "deadlines": [
