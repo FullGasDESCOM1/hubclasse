@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T03:40:54Z",
+ "generatedAt": "2026-12-17T03:39:12Z",
  "links": [
   {
    "name": "Campus",
@@ -540,14 +540,14 @@
    "2026-12-16T10:45:00Z",
    "2026-12-16T13:45:00Z",
    "METODOLOGIA DELLA PROGETTAZIONE - UNITA' DIDATTICA  2",
-   "ROOM 8 - Torino San Quintino 39",
+   "ROOM 6 - Torino San Quintino 39",
    "ZORATTI CARLO"
   ],
   [
    "2026-12-16T14:15:00Z",
    "2026-12-16T17:15:00Z",
    "METODOLOGIA DELLA PROGETTAZIONE - UNITA' DIDATTICA  2",
-   "ROOM 8 - Torino San Quintino 39",
+   "ROOM 6 - Torino San Quintino 39",
    "ZORATTI CARLO"
   ],
   [
@@ -866,6 +866,13 @@
    "DA SILVA NICODEMOS LUIZA"
   ],
   [
+   "2027-01-27T12:30:00Z",
+   "2027-01-27T15:30:00Z",
+   "STORIA E TEORIA DEI NUOVI MEDIA",
+   "ROOM 105 - Torino Nizza 18",
+   "BERNOCCHI ROBERTO"
+  ],
+  [
    "2027-01-28T10:45:00Z",
    "2027-01-28T14:45:00Z",
    "GRAPHIC DESIGN - UNITA' DIDATTICA 2",
@@ -885,6 +892,27 @@
    "FONDAMENTI DI MARKETING CULTURALE",
    "ROOM 4 - Torino San Quintino 39",
    "GALLINA FILIPPO GIUSEPPE"
+  ],
+  [
+   "2027-02-12T07:30:00Z",
+   "2027-02-12T11:15:00Z",
+   "ESAME - STORIA DELL'ARTE CONTEMPORANEA",
+   "ROOM 2 - Torino San Quintino 39",
+   "FOLLINI BERNARDO MARIA"
+  ],
+  [
+   "2027-02-17T13:15:00Z",
+   "2027-02-17T17:00:00Z",
+   "ESAME - METODOLOGIA DELLA PROGETTAZIONE",
+   "ROOM 304 - Torino Nizza 18",
+   "GUI DAMIANO"
+  ],
+  [
+   "2027-02-23T14:15:00Z",
+   "2027-02-23T18:00:00Z",
+   "ESAME - STORIA E TEORIA DEI NUOVI MEDIA",
+   "ROOM 9 - Torino San Quintino 39",
+   "BERNOCCHI ROBERTO"
   ],
   [
    "2027-03-02T10:45:00Z",
