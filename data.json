@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T03:44:03Z",
+ "generatedAt": "2026-12-19T03:39:03Z",
  "links": [
   {
    "name": "Campus",
@@ -389,20 +389,6 @@
   }
  ],
  "events": [
-  [
-   "2026-11-27T07:30:00Z",
-   "2026-11-27T10:30:00Z",
-   "METODOLOGIA DELLA PROGETTAZIONE - UNITA' DIDATTICA  1",
-   "ROOM 7 - Torino San Quintino 39",
-   "GUI DAMIANO"
-  ],
-  [
-   "2026-11-27T10:45:00Z",
-   "2026-11-27T13:45:00Z",
-   "STORIA DELL'ARTE CONTEMPORANEA",
-   "ROOM 8 - Torino San Quintino 39",
-   "FOLLINI BERNARDO MARIA"
-  ],
   [
    "2026-11-30T10:45:00Z",
    "2026-11-30T13:45:00Z",
@@ -822,6 +808,13 @@
    "FONDAMENTI DI MARKETING CULTURALE",
    "ROOM 8 - Torino San Quintino 39",
    "GALLINA FILIPPO GIUSEPPE"
+  ],
+  [
+   "2027-01-25T09:00:00Z",
+   "2027-01-25T10:15:00Z",
+   "FORUM DES COM 1",
+   "ROOM 3 - Torino San Quintino 39",
+   ""
   ],
   [
    "2027-01-25T10:45:00Z",
